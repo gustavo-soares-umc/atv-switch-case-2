@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistema de Checkout - Switch Case</title>
+  </head>
+  <body>
+    <div class="caixa-pagamento">
+      <h2>Finalizar Compra</h2>
+
+      <label for="valorTotal">Valor da Compra (R$):</label>
+      <input type="number" id="valorTotal" placeholder="0,00" step="0.01" />
+
+      <label for="metodo">Forma de Pagamento:</label>
+      <select id="metodo">
+        <option value="">Selecione...</option>
+        <option value="1">1 - Dinheiro/PIX (10% de desconto)</option>
+        <option value="2">2 - Débito (5% de desconto)</option>
+        <option value="3">3 - Crédito (Valor Total)</option>
+      </select>
+
+      <button onclick="processarPagamento()">Calcular Total</button>
+
+      <div id="resultado"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
